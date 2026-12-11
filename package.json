@@ -1,35 +1,24 @@
 {
-  "name": "@babel/helper-globals",
-  "version": "7.29.7",
-  "author": "The Babel Team (https://babel.dev/team)",
-  "license": "MIT",
-  "description": "A collection of JavaScript globals for Babel internal usage",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/babel/babel.git",
-    "directory": "packages/babel-helper-globals"
+  "name": "offline-ride-hailing-pwa",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "publishConfig": {
-    "access": "public"
-  },
-  "exports": {
-    "./data/browser-upper.json": "./data/browser-upper.json",
-    "./data/builtin-lower.json": "./data/builtin-lower.json",
-    "./data/builtin-upper.json": "./data/builtin-upper.json",
-    "./package.json": "./package.json"
-  },
-  "keywords": [
-    "babel",
-    "globals"
-  ],
-  "devDependencies": {
-    "globals": "^16.1.0"
-  },
-  "engines": {
-    "node": ">=6.9.0"
-  },
-  "type": "commonjs",
   "dependencies": {
-    "@babel/helper-globals": "^8.1.5"
+    "leaflet": "^1.9.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-leaflet": "^5.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.0.0",
+    "vite-plugin-pwa": "^0.21.0"
   }
 }
